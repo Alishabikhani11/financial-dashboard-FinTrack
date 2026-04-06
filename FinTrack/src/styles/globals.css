@@ -1,0 +1,139 @@
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   ROOT COLORS
+========================= */
+:root {
+  --bg-dark: #020617;
+  --bg-mid: #0f172a;
+
+  --primary: #3b82f6;
+  --secondary: #10b981;
+
+  --text: #ffffff;
+  --text-muted: #94a3b8;
+}
+
+/* =========================
+   BODY BACKGROUND (NO GRID)
+========================= */
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  position: relative;
+  overflow-x: hidden;
+
+  background: radial-gradient(
+      circle at 20% 30%,
+      rgba(59, 130, 246, 0.25),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(16, 185, 129, 0.15),
+      transparent 40%
+    ),
+    linear-gradient(
+      135deg,
+      var(--bg-dark) 0%,
+      #0b1120 30%,
+      var(--bg-mid) 60%,
+      var(--bg-dark) 100%
+    );
+}
+
+/* =========================
+   GLOW EFFECTS
+========================= */
+.glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(59,130,246,0.25), transparent 70%);
+  filter: blur(100px);
+  top: -150px;
+  left: -150px;
+  z-index: 1;
+}
+
+.glow2 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(16,185,129,0.2), transparent 70%);
+  filter: blur(100px);
+  top: 0;
+  right: -150px;
+  z-index: 1;
+}
+
+/* =========================
+   CONTENT LAYER
+========================= */
+.container {
+  position: relative;
+  z-index: 2;
+  padding: 2rem;
+}
+
+/* =========================
+   BUTTON STYLES
+========================= */
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #6366f1);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* =========================
+   TEXT
+========================= */
+.text-muted {
+  color: var(--text-muted);
+}
+/* Add this in your global CSS or inside a <style> tag */
+/* Add this CSS globally or inside a style tag */
+.select-dark {
+  background-color: #22115d !important;       /* your dark bg */
+  color:white !important;                     /* white text */
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  padding-right: 2.5rem !important;            /* space for arrow */
+  background-image: url("data:image/svg+xml,%3csvg fill='white' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 0.75rem center !important;
+  background-size: 1em !important;
+  cursor: pointer !important;
+}
+
+* {
+  box-sizing: border-box;
+}

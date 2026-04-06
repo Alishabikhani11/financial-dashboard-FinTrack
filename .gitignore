@@ -1,0 +1,5 @@
+node_modules
+FinTrack/node_modules
+dist
+.env
+.vscode
